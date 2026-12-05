@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+*.mp4
+*.mp3
+*.wav
+*.aac
+output/
+assets/
+script.json
+tmp*/
+.DS_Store
