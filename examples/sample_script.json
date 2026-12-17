@@ -1,0 +1,140 @@
+[
+  {
+    "duration": 2.8,
+    "bg": "eiffel_tower_1925.jpg",
+    "bg_query": "Eiffel Tower Paris 1920s",
+    "bg_type": "image",
+    "char": "narrator/narrator_shocked.png",
+    "pos": "center",
+    "flip": false,
+    "motion": "zoom_punch",
+    "subtitle": "In 1925, ONE MAN SOLD THE EIFFEL TOWER... TWICE!",
+    "vo": "In nineteen twenty-five, one man sold the Eiffel Tower... twice!",
+    "sfx": "vine_boom.wav"
+  },
+  {
+    "duration": 2.6,
+    "bg": "paris_newspaper_1925.jpg",
+    "bg_query": "Paris newspaper vintage 1920s",
+    "bg_type": "image",
+    "char": "narrator/narrator_chalkboard.png",
+    "pos": "left",
+    "flip": false,
+    "motion": "pop_in",
+    "subtitle": "Paris was broke and the tower was rusting.",
+    "vo": "Paris was broke, and the Eiffel Tower was rusting away.",
+    "sfx": "whoosh.wav"
+  },
+  {
+    "duration": 2.8,
+    "bg": "paris_newspaper_1925.jpg",
+    "char": "narrator/narrator_explaining.png",
+    "pos": "left",
+    "flip": false,
+    "motion": "talk_bounce",
+    "subtitle": "Newspapers joked tearing it down could save money.",
+    "vo": "Local newspapers even wrote that tearing it down might actually save money.",
+    "sfx": null
+  },
+  {
+    "duration": 2.7,
+    "bg": "vintage_parchment_desk.jpg",
+    "bg_query": "vintage letter typewriter desk",
+    "bg_type": "image",
+    "char": "characters/lustig_smug.png",
+    "pos": "right",
+    "flip": false,
+    "motion": "slide_left",
+    "subtitle": "Enter Count Victor Lustig: history's smoothest con artist.",
+    "vo": "Enter Count Victor Lustig, history's smoothest con artist.",
+    "sfx": "pop.wav"
+  },
+  {
+    "duration": 2.6,
+    "bg": "vintage_parchment_desk.jpg",
+    "char": "characters/lustig_gesture.png",
+    "pos": "right",
+    "flip": false,
+    "motion": "talk_bounce",
+    "subtitle": "He forged government stationery for Paris's scrap dealers.",
+    "vo": "He forged official government stationery and summoned Paris's top scrap metal dealers.",
+    "sfx": null
+  },
+  {
+    "duration": 2.5,
+    "bg": "default_dark_parchment.jpg",
+    "char": "narrator/narrator_sneaky.png",
+    "pos": "left",
+    "flip": false,
+    "motion": "pop_in",
+    "subtitle": "He whispered: 'The sale is a secret.'",
+    "vo": "He leaned in and whispered: the sale is strictly confidential, or the public would riot.",
+    "sfx": "whoosh.wav"
+  },
+  {
+    "duration": 2.8,
+    "bg": "default_dark_parchment.jpg",
+    "char": "characters/lustig_bribe.png",
+    "pos": "center",
+    "flip": false,
+    "motion": "zoom_punch",
+    "subtitle": "One dealer was suspicious... so Lustig asked for a bribe.",
+    "vo": "Dealer Andre Poisson grew suspicious, so Lustig pretended to be a corrupt official needing a bribe.",
+    "sfx": null
+  },
+  {
+    "duration": 2.7,
+    "bg": "default_dark_parchment.jpg",
+    "char": "characters/lustig_bribe.png",
+    "pos": "right",
+    "flip": false,
+    "motion": "talk_bounce",
+    "subtitle": "Poisson paid the fake contract PLUS a massive bribe!",
+    "vo": "That convinced him instantly. Poisson paid for the tower plus a massive secret bribe!",
+    "sfx": "cash.wav"
+  },
+  {
+    "duration": 2.5,
+    "bg": "eiffel_tower_1925.jpg",
+    "char": "characters/lustig_running.png",
+    "pos": "center",
+    "flip": false,
+    "motion": "slide_right",
+    "subtitle": "Lustig hopped a steam train to Vienna with the cash!",
+    "vo": "Lustig grabbed the suitcase of cash and hopped the next steam train straight to Vienna!",
+    "sfx": "whoosh.wav"
+  },
+  {
+    "duration": 2.6,
+    "bg": "paris_newspaper_1925.jpg",
+    "char": "narrator/narrator_facepalm.png",
+    "pos": "center",
+    "flip": false,
+    "motion": "shake",
+    "subtitle": "Poisson was too humiliated to even tell the police!",
+    "vo": "Poisson was so humiliated that he never even reported the scam to the police!",
+    "sfx": "vine_boom.wav"
+  },
+  {
+    "duration": 2.8,
+    "bg": "eiffel_tower_1925.jpg",
+    "char": "characters/lustig_triumph.png",
+    "pos": "right",
+    "flip": false,
+    "motion": "talk_bounce",
+    "subtitle": "Six months later, Lustig came back and sold it AGAIN!",
+    "vo": "So six months later, Lustig returned to Paris and tried to sell the Eiffel Tower a second time!",
+    "sfx": "pop.wav"
+  },
+  {
+    "duration": 2.7,
+    "bg": "eiffel_tower_1925.jpg",
+    "char": "narrator/narrator_shrug.png",
+    "pos": "center",
+    "flip": false,
+    "motion": "shake",
+    "subtitle": "Subscribe before someone sells your house.",
+    "vo": "Subscribe before someone sells your house as scrap metal.",
+    "sfx": "vine_boom.wav"
+  }
+]
